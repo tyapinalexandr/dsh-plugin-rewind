@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Message rewind",
+    "description": "Edit an earlier message: the working copy rolls back to the files it had at that turn, and the edited message, attachments included, continues the same chat.",
+    "detail": "docs/DETAIL.md"
+  }
+}

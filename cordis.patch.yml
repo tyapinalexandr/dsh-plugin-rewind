@@ -1,0 +1,3 @@
+- insert:
+    - id: rewind
+      name: '@local/dsh-plugin-rewind'
