@@ -32,7 +32,7 @@ The interface strings are in Russian and English.
 
 ## Installation
 
-The supported version is `engines.dsh: ^0.3.0-rc.1` (checked on 0.3.0-rc.4).
+The supported version is `engines.dsh: ^0.4.0-rc.2` (checked on 0.4.0-rc.2).
 Installing on another version may be blocked by the manifest check.
 
 The plugin is installed as an ordinary bundle, with an absolute path to the
